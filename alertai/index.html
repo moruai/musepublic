@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="lt"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="60">
+<meta name="robots" content="noindex, nofollow">
+<title>Alertai</title>
+<style>
+  * { margin:0; box-sizing:border-box; }
+  body { background:#0b0e13; color:#e8ecf1; font-family:system-ui,sans-serif;
+         padding:2.2vmin 3vmin; }
+  header { display:flex; justify-content:space-between; align-items:baseline;
+            margin-bottom:2vmin; }
+  h1 { font-size:4.2vmin; font-weight:700; }
+  .updated { font-size:2.4vmin; color:#8b95a5; }
+  .gates { display:grid; grid-template-columns:repeat(3,1fr); gap:1.6vmin;
+            margin-bottom:2.4vmin; }
+  .gate { border-radius:1.6vmin; padding:1.8vmin 2vmin; background:#141a23;
+           border-left:0.7vmin solid #3a4353; }
+  .gate.open { border-left-color:#2ea86a; }
+  .gate.closed { border-left-color:#c0453e; }
+  .gate-name { font-size:2.2vmin; color:#8b95a5; }
+  .gate-state { font-size:3.2vmin; font-weight:700; margin:0.4vmin 0; }
+  .gate-detail { font-size:2.2vmin; color:#aeb8c6; }
+  .ev { display:flex; gap:2.4vmin; align-items:baseline;
+         padding:1.5vmin 2vmin; border-radius:1.4vmin; margin-bottom:1.1vmin;
+         background:#11161f; border-left:0.7vmin solid #3a4353; }
+  .ev.bull { border-left-color:#2ea86a; }
+  .ev.bear { border-left-color:#c0453e; }
+  .ev-time { font-size:3.4vmin; font-weight:700; min-width:13vmin;
+              font-variant-numeric:tabular-nums; }
+  .ev-sym { font-size:3.4vmin; font-weight:700; }
+  .ev-kind { font-size:2.8vmin; color:#aeb8c6; }
+  .ev-dir { font-size:2.8vmin; }
+  .bull .ev-dir { color:#3ecf82; } .bear .ev-dir { color:#e0655e; }
+  .ev-detail { font-size:2.4vmin; color:#8b95a5; margin-top:0.3vmin; }
+  footer { margin-top:2vmin; font-size:2vmin; color:#5d6775; }
+</style></head><body>
+<header><h1>Paskutiniai alertai</h1>
+<div class="updated">atnaujinta 14:36 · Lietuvos laikas · kas minutę</div></header>
+<div class="gates"><div class="gate open"><div class="gate-name">Auksas · Londono range 09:00–12:00</div><div class="gate-state">ATVIRA</div><div class="gate-detail">range 3640.30-3656.63, exited below at 14:00</div></div><div class="gate open"><div class="gate-name">NQ · nakties range 01:00–09:00</div><div class="gate-state">ATVIRA</div><div class="gate-detail">night range 27733.26-28034.74, exited above at 09:00</div></div><div class="gate open"><div class="gate-name">ES · nakties range 01:00–09:00</div><div class="gate-state">ATVIRA</div><div class="gate-detail">night range 7298.35-7342.12, exited above at 09:15</div></div></div>
+<div class="ev neutral"><div class="ev-time">14:12</div><div class="ev-main"><span class="ev-sym">XAUUSD</span> <span class="ev-kind">breakout_bear h4</span> <span class="ev-dir">● </span><div class="ev-detail">mother 3 643.79–3 690.36 · close 3 642.97</div></div></div><div class="ev neutral"><div class="ev-time">14:12</div><div class="ev-main"><span class="ev-sym">SOLUSDT</span> <span class="ev-kind">breakout_bear h4</span> <span class="ev-dir">● </span><div class="ev-detail">mother 58.53–59.52 · close 57.91</div></div></div><div class="ev neutral"><div class="ev-time">14:12</div><div class="ev-main"><span class="ev-sym">XAUUSD</span> <span class="ev-kind">Pitchfork H1</span> <span class="ev-dir">● </span><div class="ev-detail">lower linija 3 647.59 · close 3 642.97 (below)</div></div></div><div class="ev neutral"><div class="ev-time">14:12</div><div class="ev-main"><span class="ev-sym">XAUUSD</span> <span class="ev-kind">Pitchfork H4</span> <span class="ev-dir">● </span><div class="ev-detail">upper_50 linija 3 648.88 · close 3 642.97 (below)</div></div></div><div class="ev bear"><div class="ev-time">14:05</div><div class="ev-main"><span class="ev-sym">USTEC</span> <span class="ev-kind">CHoCH M5</span> <span class="ev-dir">▼ bear</span><div class="ev-detail">lygis 28 005.26 · close 27 987.26 · RSI 36.5</div></div></div><div class="ev bull"><div class="ev-time">13:40</div><div class="ev-main"><span class="ev-sym">USTEC</span> <span class="ev-kind">CHoCH M5</span> <span class="ev-dir">▲ bull</span><div class="ev-detail">lygis 28 033.24 · close 28 044.74 · RSI 54.8</div></div></div><div class="ev bear"><div class="ev-time">12:50</div><div class="ev-main"><span class="ev-sym">USTEC</span> <span class="ev-kind">CHoCH M5</span> <span class="ev-dir">▼ bear</span><div class="ev-detail">lygis 28 030.01 · close 28 021.51 · RSI 41.8</div></div></div><div class="ev bull"><div class="ev-time">11:30</div><div class="ev-main"><span class="ev-sym">USTEC</span> <span class="ev-kind">CHoCH M5</span> <span class="ev-dir">▲ bull</span><div class="ev-detail">lygis 28 045.49 · close 28 061.49 · RSI 62.3</div></div></div><div class="ev neutral"><div class="ev-time">10:12</div><div class="ev-main"><span class="ev-sym">SOLUSDT</span> <span class="ev-kind">inside bar h4</span> <span class="ev-dir">● </span><div class="ev-detail">mother 58.53–59.52 · close 59.17</div></div></div><div class="ev bear"><div class="ev-time">10:00</div><div class="ev-main"><span class="ev-sym">BTCUSDT</span> <span class="ev-kind">CHoCH M15</span> <span class="ev-dir">▼ bear</span><div class="ev-detail">lygis 45 815.11 · close 45 743.00 · RSI 43.9</div></div></div><div class="ev bear"><div class="ev-time">10:00</div><div class="ev-main"><span class="ev-sym">SOLUSDT</span> <span class="ev-kind">CHoCH M15</span> <span class="ev-dir">▼ bear</span><div class="ev-detail">lygis 58.95 · close 58.85 · RSI 40.4</div></div></div><div class="ev bear"><div class="ev-time">09:40</div><div class="ev-main"><span class="ev-sym">USTEC</span> <span class="ev-kind">CHoCH M5</span> <span class="ev-dir">▼ bear</span><div class="ev-detail">lygis 28 027.01 · close 28 024.76 · RSI 52.6</div></div></div><div class="ev bull"><div class="ev-time">09:12</div><div class="ev-main"><span class="ev-sym">BTCUSDT</span> <span class="ev-kind">CRT daily</span> <span class="ev-dir">▲ bull</span><div class="ev-detail">range 45 738.00–47 414.01 · sweep 45 440.51</div></div></div><div class="ev bull"><div class="ev-time">07:45</div><div class="ev-main"><span class="ev-sym">BTCUSDT</span> <span class="ev-kind">CHoCH M15</span> <span class="ev-dir">▲ bull</span><div class="ev-detail">lygis 45 723.50 · close 45 773.54 · RSI 45.6</div></div></div>
+<footer>Testinis stebėjimas, ne prekybos rekomendacija. Rodomi įvykiai po
+range vartų; divergencijos kol kas nežurnaluojamos.</footer>
+</body></html>
