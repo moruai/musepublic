@@ -1,0 +1,30 @@
+name: Alertai
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: alertai
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Stebėjimas ir puslapio generavimas (grynas Python)
+        run: |
+          python3 alertai/scripts/journal.py || true
+          python3 alertai/scripts/crt.py || true
+          python3 alertai/scripts/inside_bar.py || true
+          python3 alertai/scripts/pitchfork.py || true
+          python3 alertai/scripts/dashboard.py
+      - name: Commit tik jei pasikeitė
+        run: |
+          git config user.name "alertai-bot"
+          git config user.email "actions@github.com"
+          git add alertai
+          git diff --cached --quiet || git commit -m "Alertai: automatinis atnaujinimas"
+          git push
