@@ -85,12 +85,7 @@ def collect():
             events.append((t, r["symbol"], f"{kind} {r['tf']}", "",
                            f"mother {fmt(r['mother_low'])}–{fmt(r['mother_high'])}"
                            f" · close {fmt(r['close'])}"))
-    for r in rows("pitchfork-journal.csv"):
-        t = lt_time(r["time_utc"])
-        if t:
-            events.append((t, r["symbol"], f"Pitchfork {r['tf'].upper()}", "",
-                           f"{r['line']} linija {fmt(r['level'])}"
-                           f" · close {fmt(r['close'])} ({r['side']})"))
+    # Pitchfork pašalintas iš alertų 2026-12-21 (Modesto nurodymas)
     events.sort(key=lambda e: e[0], reverse=True)
     return events
 
