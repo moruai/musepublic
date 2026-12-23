@@ -17,3 +17,4 @@ time_utc,symbol,tf,period,side,direction,range_high,range_low,sweep_extreme,pric
 2026-12-22T09:33:12.395116+00:00,SOLUSDT,daily,2026-12-22,low_sweep,bull,59.515,56.645,56.505,57.645
 2026-12-22T17:08:17.446483+00:00,US500,daily,2026-12-22,low_sweep,bull,7378.09,7298.35,7294.88,7300.62
 2026-12-22T21:54:09.070377+00:00,BTCUSDT,weekly,2026-12-21,high_sweep,bear,48028.885,42513.375,48161.535,48019.985
+2026-12-23T01:49:30.728073+00:00,SOLUSDT,weekly,2026-12-21,high_sweep,bear,61.525,52.985,62.475,58.795
